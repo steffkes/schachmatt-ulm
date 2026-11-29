@@ -6,6 +6,10 @@
         <p class="subtitle">Schachmatt Ulm</p>
       </h2>
 
+      <p class="has-text-grey mb-4">
+        Diese Regeln galten für die Ausgaben 2025 und 2026.
+      </p>
+
       <div class="notification is-danger has-text-light">
         Es ist verboten die Treppen nach unten zu laufen!
       </div>

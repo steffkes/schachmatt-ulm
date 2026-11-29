@@ -65,7 +65,6 @@
 
             <div class="navbar-dropdown">
               <a href="/wettkampf/konzept" class="navbar-item"> Konzept </a>
-              <a href="/wettkampf/zeitplan" class="navbar-item"> Zeitplan </a>
               <a href="/wettkampf/regeln" class="navbar-item"> Regeln </a>
               <a href="/wettkampf/impressionen" class="navbar-item">
                 Impressionen
@@ -73,23 +72,12 @@
             </div>
           </div>
 
-          <div class="navbar-item has-dropdown is-hoverable">
-            <a class="navbar-link"> Teilnehmer </a>
-
-            <div class="navbar-dropdown">
-              <a href="/anmeldung" class="navbar-item"> Anmeldung </a>
-              <a href="/teilnehmer/unterkunft" class="navbar-item">
-                Unterkunft
-              </a>
-              <a href="/teilnehmer/ausflugsziele" class="navbar-item">
-                Ausflugsziele
-              </a>
-            </div>
-          </div>
         </div>
       </div>
     </nav>
   </div>
+
+  <FarewellNotice />
 
   <slot />
 

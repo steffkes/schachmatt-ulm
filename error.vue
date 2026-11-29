@@ -13,9 +13,12 @@ const handleError = () => clearError({ redirect: "/" });
     <section class="section">
       <div class="container is-max-desktop">
         <h1 class="title">
-          Die 1. Edition Schachmatt Ulm fand am 08.02.2025 statt
+          Schachmatt Ulm fand 2025 und 2026 statt
         </h1>
-        <p class="mb-6">Die aufgeraufene Seite existiert nicht (mehr).</p>
+        <p class="mb-6">
+          Weitere Ausgaben wird es nicht geben. Die aufgerufene Seite existiert
+          nicht (mehr).
+        </p>
         <button @click="handleError" class="button">
           Bring mich zur Startseite
         </button>
