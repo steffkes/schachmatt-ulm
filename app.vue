@@ -13,9 +13,14 @@
   --bulma-primary-invert-l: 10%;
 }
 
-/* Desktop: kein Schatten hinter dem Logo, der Himmel über dem Hotelturm reicht als Grund.
-   Überschreibt den Verlauf aus CompetitionsHero des Layers, mobil bleibt er. */
-.hero-column .hero-image.is-hidden-touch::after {
-  display: none;
+/* Desktop: leichter Verlauf in Himmelblau statt des dunklen aus CompetitionsHero des Layers.
+   Ganz ohne hat das Logo auf dem hellen Himmel nur etwa 2:1 Kontrast, so gut 3:1. */
+:root .hero-column .hero-image.mit-verlauf.is-hidden-touch::after {
+  background: radial-gradient(
+    ellipse 75% 40% at 100% 0%,
+    rgb(15 60 100 / 0.55),
+    rgb(15 60 100 / 0.275) 45%,
+    transparent 100%
+  );
 }
 </style>
