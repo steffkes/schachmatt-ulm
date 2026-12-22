@@ -31,8 +31,9 @@ const bilder = [
   "767_Z7B_0270",
   "489_Z7A_1346",
   "636_DSC09661",
-  "611_DSC03134",
+  // Zeile 3 soll optisch zur Mitte laufen: 611 (läuft nach links) muss rechts stehen, 716 (läuft nach vorn) links
   "716_DSC03246",
+  "611_DSC03134",
   "423_DSC09566",
   "811_Z7B_0414",
 ];
