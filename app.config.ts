@@ -20,6 +20,12 @@ export default defineAppConfig({
       text: "Danke für die vergangenen Jahre – an alle Teams, Helferinnen und Helfer und an unsere Partner. Ein ganz besonderes Dankeschön geht an das Maritim Hotel Ulm: Ohne eure Unterstützung wäre dieser Wettkampf gar nicht möglich gewesen.",
     },
 
+    // Lobby-Sprint 2025 (540_Z7B_9874) statt Hero-Bild: Der Hotelturm ist hochkant und passt nicht ins Querformat
+    og: {
+      imageAlt:
+        "Zwei Feuerwehrleute in roter Einsatzkleidung sprinten durch die Lobby des Maritim Hotels, unten links das Logo von Schachmatt Ulm",
+    },
+
     partners: [
       {
         name: "Denzel",
