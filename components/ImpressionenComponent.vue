@@ -4,8 +4,7 @@
     <p class="subtitle">Schachmatt Ulm 2025</p>
   </h2>
 
-  <!-- 636 und 716 gehören nebeneinander (beide laufen zur Mitte): in derselben Zeile lassen.
-       columns statt fixed-grid: das misst die Inhaltsspalte und wäre am Desktop einspaltig -->
+  <!-- columns statt fixed-grid: das misst die Inhaltsspalte und wäre am Desktop einspaltig -->
   <div class="columns is-multiline is-variable is-1">
     <div v-for="bild in bilder" :key="bild" class="column is-6">
       <figure class="image">
@@ -31,8 +30,8 @@ const bilder = [
   "268_DSC02884",
   "767_Z7B_0270",
   "489_Z7A_1346",
-  "611_DSC03134",
   "636_DSC09661",
+  "611_DSC03134",
   "716_DSC03246",
   "423_DSC09566",
   "811_Z7B_0414",
