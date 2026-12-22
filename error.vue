@@ -12,17 +12,14 @@ const handleError = () => clearError({ redirect: "/" });
   <NuxtLayout>
     <section class="section">
       <div class="container is-max-desktop">
-        <h1 class="title">
-          Schachmatt Ulm fand 2025 und 2026 statt
-        </h1>
-        <p class="mb-6">
+        <PageIntro title="Schachmatt Ulm fand 2025 und 2026 statt">
           Weitere Ausgaben wird es nicht geben. Die aufgerufene Seite existiert
           nicht (mehr).
-        </p>
-        <button @click="handleError" class="button">
+        </PageIntro>
+        <button @click="handleError" class="button is-primary">
           Bring mich zur Startseite
         </button>
-        <p class="mt-6 has-text-grey-lighter">
+        <p class="mt-6 has-text-grey">
           Fehler {{ error?.statusCode }}
           <span v-if="error?.statusMessage"> / {{ error.statusMessage }} </span>
         </p>

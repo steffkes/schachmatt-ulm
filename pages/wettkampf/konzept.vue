@@ -8,17 +8,18 @@ useSeoMeta({
 <template>
   <section class="section">
     <div class="container is-max-desktop">
-      <h1 class="title">Wie Schachmatt Ulm funktioniert hat</h1>
-      <p class="subtitle">Rückblick auf die Ausgaben 2025 und 2026</p>
+      <PageIntro title="Wie Schachmatt Ulm funktioniert hat">
+        Rückblick auf die Ausgaben 2025 und 2026
+      </PageIntro>
       <QuoteElement name="Lukas" department="Feuerwehr Ulm">
         <p>Es tut schon weh, aber ist irgendwie geil.</p>
       </QuoteElement>
     </div>
   </section>
 
-  <ImageSection url="/images/022_Z7B_9362.jpg" :position="{ x: 40 }">
+  <BildMitUnterschrift url="/images/022_Z7B_9362.jpg" :ratio="2 / 3" :position="{ x: 40 }">
     Unsere Wettkampf-Location war das Maritim Hotel Ulm!
-  </ImageSection>
+  </BildMitUnterschrift>
 
   <section class="section">
     <div class="container is-max-desktop">
@@ -43,9 +44,9 @@ useSeoMeta({
     </div>
   </section>
 
-  <ImageSection url="/images/339_Z7B_9652.jpg" :position="{ x: 50 }">
+  <BildMitUnterschrift url="/images/339_Z7B_9652.jpg" :ratio="3 / 2" :position="{ x: 50 }">
     Zwei Teams standen sich am Start gegenüber: das Langsamere schied aus.
-  </ImageSection>
+  </BildMitUnterschrift>
 
   <section class="section">
     <div class="container is-max-desktop">
@@ -68,9 +69,9 @@ useSeoMeta({
     </div>
   </section>
 
-  <ImageSection url="/images/170_Z7B_9489.jpg" :position="{ x: 60 }">
+  <BildMitUnterschrift url="/images/170_Z7B_9489.jpg" :ratio="3 / 2" :position="{ x: 60 }">
     Das war der Ausblick nach dem Zieleinlauf.
-  </ImageSection>
+  </BildMitUnterschrift>
 
   <section class="section">
     <div class="container is-max-desktop">

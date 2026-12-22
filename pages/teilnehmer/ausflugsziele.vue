@@ -8,15 +8,15 @@ useSeoMeta({
 <template>
   <section class="section">
     <div class="container is-max-desktop">
-      <h1 class="title">Was du/die Familie unternehmen kannst</h1>
-      <p class="subtitle">
+      <PageIntro title="Was du/die Familie unternehmen kannst">
         Ein paar Ideen, was es in/um Ulm noch so alles gibt
-      </p>
+      </PageIntro>
     </div>
   </section>
 
   <ImageSection
     url="/images/ausflugsziele/ulmer-wochenmarkt.webp"
+    :ratio="1500 / 1024"
     :position="{ x: 35 }"
   >
     <p class="title is-4">
@@ -35,6 +35,7 @@ useSeoMeta({
 
   <ImageSection
     url="/images/ausflugsziele/ulmer-muenster.jpg"
+    :ratio="16 / 9"
     :position="{ x: 45 }"
   >
     <p class="title is-4">
@@ -73,7 +74,7 @@ useSeoMeta({
     </p>
   </ImageSection>
 
-  <ImageSection url="/images/ausflugsziele/donaubad.jpg" :position="{ x: 40 }">
+  <ImageSection url="/images/ausflugsziele/donaubad.jpg" :ratio="3 / 2" :position="{ x: 40 }">
     <p class="title is-4">
       <a href="https://www.donaubad.de/">Donaubad</a>
     </p>
@@ -90,6 +91,7 @@ useSeoMeta({
 
   <ImageSection
     url="/images/ausflugsziele/eislaufanlage.jpg"
+    :ratio="1417 / 761"
     :position="{ x: 45 }"
   >
     <p class="title is-4">

@@ -1,6 +1,3 @@
-import { event, formattedDate } from "../event";
+import { event, subline } from "../event";
 
-export const useEvent = async () => {
-  const { data: registration } = await useFetch("/api/event/registration");
-  return { event, formattedDate, registration };
-};
+export const useEvent = async () => ({ event, subline });

@@ -1,6 +1,7 @@
 export const event = {
   "@context": "https://schema.org",
   "@type": "SportsEvent",
+  url: "https://www.schachmatt-ulm.de",
   name: "Schachmatt Ulm",
   description: "Feuerwehr-Treppenlauf im K.O.-System",
   startDate: "2026-02-01",
@@ -27,12 +28,6 @@ export const event = {
   },
   image: ["https://www.schachmatt-ulm.de/og.jpg"],
 };
-export const formattedDate = new Date(event.startDate).toLocaleDateString(
-  "de-DE",
-  {
-    weekday: "long",
-    year: "2-digit",
-    month: "2-digit",
-    day: "2-digit",
-  },
-);
+
+// Zeile für den Teilen-Titel, gehört nicht zu schema.org
+export const subline = event.location.name;

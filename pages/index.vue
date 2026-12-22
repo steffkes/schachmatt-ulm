@@ -30,9 +30,9 @@
     </div>
   </section>
 
-  <ImageSection url="/images/517_DSC02999.jpg" :position="{ x: 65 }">
+  <BildMitUnterschrift url="/images/517_DSC02999.jpg" :ratio="3 / 2" :position="{ x: 65 }">
     Claudio war eindeutig froh, als er oben angekommen ist ;)
-  </ImageSection>
+  </BildMitUnterschrift>
 
   <section class="section">
     <div class="container is-max-desktop">
@@ -42,9 +42,9 @@
     </div>
   </section>
 
-  <ImageSection url="/images/403_DSC09531.jpg" :position="{ x: 60 }">
+  <BildMitUnterschrift url="/images/403_DSC09531.jpg" :ratio="3 / 2" :position="{ x: 60 }">
     Auch wenn es "nur" 18 Stockwerke sind … gilt Zähne zeigen
-  </ImageSection>
+  </BildMitUnterschrift>
 
   <section class="section">
     <div class="container is-max-desktop">
@@ -91,17 +91,3 @@
     </div>
   </section>
 </template>
-
-<script setup>
-const { event, formattedDate, registration } = await useEvent();
-
-useSeoMeta({
-  description:
-    "Feuerwehr-Treppenlauf im K.O.-System (" +
-    formattedDate +
-    ") @ " +
-    event.location.name,
-  ogTitle: event.name + " (" + formattedDate + ")",
-  ogDescription: "Treppenlauf im K.O.-System @ " + event.location.name,
-});
-</script>

@@ -212,10 +212,10 @@
     </div>
   </section>
 
-  <ImageSection url="/images/066_Z7A_1290.jpg" :position="{ x: 60 }">
+  <BildMitUnterschrift url="/images/066_Z7A_1290.jpg" :ratio="3 / 2" :position="{ x: 60 }">
     Mitmachen dürfen alle: egal ob THW bzw. Berufs-, Werks- oder Freiwillige
     Feuerwehr!
-  </ImageSection>
+  </BildMitUnterschrift>
 
   <section class="section" id="haftungsausschluss">
     <div class="container is-max-desktop">
