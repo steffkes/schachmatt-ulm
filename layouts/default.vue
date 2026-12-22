@@ -10,14 +10,6 @@ const { event, subline } = await useEvent();
 const { startDate, endDate, ...heroEvent } = event;
 
 useHead({
-  script: [
-    {
-      src: "/pl/script.js",
-      "data-api": "/pl/event",
-      "data-domain": "schachmatt-ulm.de",
-      defer: true,
-    },
-  ],
   link: [
     {
       rel: "icon",

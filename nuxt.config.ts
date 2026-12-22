@@ -23,4 +23,7 @@ export default defineNuxtConfig({
           { install: true },
         ],
       ],
+  modules: ["@nuxtjs/plausible"],
+  // Domain setzt plugins/plausible-domain.client.js aus dem Hostnamen
+  plausible: {},
 });
