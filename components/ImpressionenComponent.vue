@@ -4,52 +4,12 @@
     <p class="subtitle">Schachmatt Ulm 2025</p>
   </h2>
 
-  <div class="grid is-col-min-12">
-    <div class="cell">
+  <!-- 636 und 716 gehören nebeneinander (beide laufen zur Mitte): in derselben Zeile lassen.
+       columns statt fixed-grid: das misst die Inhaltsspalte und wäre am Desktop einspaltig -->
+  <div class="columns is-multiline is-variable is-1">
+    <div v-for="bild in bilder" :key="bild" class="column is-6">
       <figure class="image">
-        <img src="/images/2025/268_DSC02884.jpg" />
-      </figure>
-    </div>
-    <div class="cell">
-      <figure class="image">
-        <img src="/images/2025/767_Z7B_0270.jpg" />
-      </figure>
-    </div>
-    <div class="cell">
-      <figure class="image">
-        <img src="/images/2025/489_Z7A_1346.jpg" />
-      </figure>
-    </div>
-
-    <div class="cell">
-      <figure class="image">
-        <img src="/images/2025/716_DSC03246.jpg" />
-      </figure>
-    </div>
-    <div class="cell">
-      <figure class="image">
-        <img src="/images/2025/700_Z7A_1412.jpg" />
-      </figure>
-    </div>
-    <div class="cell">
-      <figure class="image">
-        <img src="/images/2025/611_DSC03134.jpg" />
-      </figure>
-    </div>
-
-    <div class="cell">
-      <figure class="image">
-        <img src="/images/2025/636_DSC09661.jpg" />
-      </figure>
-    </div>
-    <div class="cell">
-      <figure class="image">
-        <img src="/images/2025/423_DSC09566.jpg" />
-      </figure>
-    </div>
-    <div class="cell">
-      <figure class="image">
-        <img src="/images/2025/811_Z7B_0414.jpg" />
+        <img :src="`/images/2025/${bild}.jpg`" alt="" />
       </figure>
     </div>
   </div>
@@ -65,3 +25,16 @@
     ></iframe>
   </figure>
 </template>
+
+<script setup>
+const bilder = [
+  "268_DSC02884",
+  "767_Z7B_0270",
+  "489_Z7A_1346",
+  "611_DSC03134",
+  "636_DSC09661",
+  "716_DSC03246",
+  "423_DSC09566",
+  "811_Z7B_0414",
+];
+</script>
